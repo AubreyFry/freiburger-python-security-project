@@ -279,3 +279,7 @@ because it needs to reach a container on the same machine.
 
 CSIT 2033 — Programming for Cybersecurity, Trine University.
 Aubrey Freiburger.
+
+## License
+
+Apache License 2.0. See LICENSE.
